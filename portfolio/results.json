@@ -1,0 +1,17 @@
+{
+  "retrieval": {
+    "cases": 8,
+    "correct": 8,
+    "errors_question_expected_actual": []
+  },
+  "ranking": {
+    "popularity": {
+      "Recall@5": 0.145,
+      "NDCG@5": 0.0899
+    },
+    "markov": {
+      "Recall@5": 0.765,
+      "NDCG@5": 0.663
+    }
+  }
+}

@@ -70,6 +70,8 @@ Across professional software and AI projects, I have worked on:
 
 ## 📂 Public Code Samples
 
+- [Applied AI portfolio](portfolio/) — Runnable FastAPI examples with [document QA](portfolio/rag/), [Property Agent](portfolio/property_agent/) and [next-item ranking](portfolio/ranking/). Includes regression tests and offline evaluation.
+
 - [Go + React Full-Stack Application](https://github.com/JuanSolisCTJ13/Golang_todolist) — Go REST backend, React frontend, SQLite, and a documented FastAPI ML API component.
 - [Neural Network Learning Rate Optimization](https://github.com/JuanSolisCTJ13/optimal-learning-rate) — scikit-learn experimentation using MLPClassifier and GridSearchCV.
 - [Booking UI Monorepo](https://github.com/JuanSolisCTJ13/booking-ui) — Next.js application structure and shared frontend packages.
