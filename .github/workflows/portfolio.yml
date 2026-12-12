@@ -19,3 +19,29 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest -v
       - run: python evaluate.py | diff -u results.json -
+      - run: python -m rag.benchmark | diff -u rag/report.json -
+      - run: docker build -t ai001 .
+      - run: docker run --rm ai001 python -m unittest -q
+  pgvector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: temporary-ci-only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r portfolio/requirements.txt
+      - run: python -m unittest -v test_ai001.PostgresTests
+        working-directory: portfolio
+        env:
+          TEST_PGVECTOR_DSN: postgresql://postgres:temporary-ci-only@localhost:5432/postgres

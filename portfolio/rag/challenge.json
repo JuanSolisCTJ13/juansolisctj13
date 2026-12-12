@@ -1,0 +1,14 @@
+[
+ ["What is the retention period for application logs?", "platform@3.0#retention"],
+ ["How many days before sensor readings are deleted?", "ops@1.2#retention"],
+ ["How often do we check model drift?", "models@2.1#drift"],
+ ["When does the nightly database backup start?", "platform@3.0#backup"],
+ ["How long should I wait for inference?", "platform@3.0#timeout"],
+ ["Who should receive a missing telemetry alert?", "ops@1.2#telemetry"],
+ ["When do we restore database backups?", null],
+ ["What time zone does the supervisor work in?", null],
+ ["What is the current model recall?", null],
+ ["What is the monthly cost of application logs?", null],
+ ["Who can delete training artifacts?", null],
+ ["Where are backups stored?", null]
+]

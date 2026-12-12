@@ -5,9 +5,11 @@ from pydantic import BaseModel, Field, StrictInt
 
 from property_agent.service import Turn, step
 from rag.service import answer
+from rag.routes import router
 from ranking.model import NextItem, sessions
 
 app = FastAPI(title="Applied AI portfolio", version="1.0")
+app.include_router(router)
 ranker = NextItem(sessions(count=1000))
 
 
