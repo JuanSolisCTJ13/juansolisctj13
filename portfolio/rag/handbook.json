@@ -1,0 +1,26 @@
+[
+  {"id":"ops","version":"1.2","sections":{
+    "retention":"Archive sensor readings for 90 days before deletion.",
+    "calibration":"Calibrate vibration sensors every 30 days.",
+    "telemetry":"Send missing telemetry alerts to the shift supervisor.",
+    "quality":"Reject telemetry batches when more than 5 percent of readings are missing.",
+    "backfill":"Limit telemetry backfill requests to seven days per batch.",
+    "clock":"Store sensor timestamps in UTC."
+  }},
+  {"id":"models","version":"2.1","sections":{
+    "rollback":"Roll back the model if validation recall drops below 0.75.",
+    "drift":"Review model drift every Monday with the data team.",
+    "lineage":"Log the dataset version and commit hash for each training run.",
+    "canary":"Route 10 percent of traffic to a canary model for one hour.",
+    "approval":"The model owner approves promotion to production.",
+    "retention":"Retain training artifacts for 180 days."
+  }},
+  {"id":"platform","version":"3.0","sections":{
+    "latency":"Page the platform team when search latency exceeds two seconds for five minutes.",
+    "backup":"Run database backups daily at midnight UTC.",
+    "restore":"Test database restore procedures quarterly.",
+    "retention":"Retain application logs for 14 days.",
+    "timeout":"Set the inference timeout to 30 seconds.",
+    "retry":"Retry transient inference errors twice with exponential backoff."
+  }}
+]

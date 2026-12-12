@@ -1,0 +1,89 @@
+{
+  "snapshot": "1f1dfc39ab42a25b6297515ec845315e888d752298c9273cea8e6972d749186c",
+  "bm25": {
+    "answerable": 18,
+    "unsupported": 10,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "correct_answers": 18,
+    "correct_refusals": 10,
+    "false_answers_on_unsupported": 0,
+    "invalid_quotes": 0,
+    "errors": []
+  },
+  "hybrid": {
+    "answerable": 18,
+    "unsupported": 10,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "correct_answers": 18,
+    "correct_refusals": 10,
+    "false_answers_on_unsupported": 0,
+    "invalid_quotes": 0,
+    "errors": []
+  },
+  "challenge_bm25": {
+    "answerable": 6,
+    "unsupported": 6,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "correct_answers": 2,
+    "correct_refusals": 6,
+    "false_answers_on_unsupported": 0,
+    "invalid_quotes": 0,
+    "errors": [
+      {
+        "question": "What is the retention period for application logs?",
+        "expected": "platform@3.0#retention",
+        "actual": null
+      },
+      {
+        "question": "How often do we check model drift?",
+        "expected": "models@2.1#drift",
+        "actual": null
+      },
+      {
+        "question": "When does the nightly database backup start?",
+        "expected": "platform@3.0#backup",
+        "actual": null
+      },
+      {
+        "question": "How long should I wait for inference?",
+        "expected": "platform@3.0#timeout",
+        "actual": null
+      }
+    ]
+  },
+  "challenge_hybrid": {
+    "answerable": 6,
+    "unsupported": 6,
+    "recall_at_3": 1.0,
+    "mrr_at_3": 1.0,
+    "correct_answers": 2,
+    "correct_refusals": 6,
+    "false_answers_on_unsupported": 0,
+    "invalid_quotes": 0,
+    "errors": [
+      {
+        "question": "What is the retention period for application logs?",
+        "expected": "platform@3.0#retention",
+        "actual": null
+      },
+      {
+        "question": "How often do we check model drift?",
+        "expected": "models@2.1#drift",
+        "actual": null
+      },
+      {
+        "question": "When does the nightly database backup start?",
+        "expected": "platform@3.0#backup",
+        "actual": null
+      },
+      {
+        "question": "How long should I wait for inference?",
+        "expected": "platform@3.0#timeout",
+        "actual": null
+      }
+    ]
+  }
+}
